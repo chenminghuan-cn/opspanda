@@ -33,17 +33,7 @@
 
 ## 怎么搭的
 
-```mermaid
-flowchart LR
-    U["浏览器"] --> MAIN["主站<br/>团队 · 权限 · 数据"]
-    MAIN --> DB[("PostgreSQL")]
-    MAIN -->|"开通 / 远程连接"| HOST["云电脑"]
-    subgraph HOST["云电脑"]
-      PROBE["探针<br/>Chrome + 采集 + 执行"]
-    end
-    PROBE -->|"采集数据 · 状态上报"| DB
-    MAIN -->|"下发动作（如发私信）"| PROBE
-```
+<img src="assets/flow.png" alt="系统结构" width="100%">
 
 分三部分：
 
